@@ -1,18 +1,20 @@
 # Portfólio pessoal — Alex Martins
 
-Portfólio demonstrativo de Tecnologia da Informação desenvolvido em HTML, CSS e JavaScript.
+## O que é este portfólio
 
-A página apresenta um perfil voltado para desenvolvimento de interfaces, análise de dados e automação de tarefas, além de uma lista de projetos que pode ser filtrada por texto e categoria.
+Este é um portfólio demonstrativo de Tecnologia da Informação criado para apresentar o perfil e os trabalhos de Alex Martins, estudante de Análise e Desenvolvimento de Sistemas. A página destaca sua atuação e interesse em desenvolvimento de interfaces, análise de dados e automação de tarefas.
+
+O portfólio reúne seis projetos fictícios de exemplo, organizados nas categorias Web, Dados e Automação. Cada projeto apresenta uma breve descrição e as tecnologias utilizadas. A página também permite localizar projetos por nome, descrição ou tecnologia e filtrar os resultados por categoria.
 
 ## Visão geral
 
-O projeto possui uma apresentação principal, uma seção com seis projetos e um rodapé. Os cartões podem ser filtrados em tempo real por:
+A página contém uma apresentação pessoal, uma seção de projetos e um rodapé. Os cartões podem ser filtrados em tempo real por:
 
-- Nome ou tecnologia do projeto
+- Nome, descrição ou tecnologia do projeto
 - Categoria: Web, Dados ou Automação
 - Combinação de busca e categoria
 
-Os filtros são limpos por meio do botão **Limpar filtros**.
+A busca ignora diferenças entre maiúsculas e minúsculas e acentos. O contador informa quantos projetos correspondem aos filtros; quando nenhum projeto corresponde, uma mensagem é exibida. O botão **Limpar filtros** restaura a lista completa.
 
 ## Projetos apresentados
 
@@ -45,17 +47,15 @@ Os filtros são limpos por meio do botão **Limpar filtros**.
 - Plotly
 - OpenPyXL
 
-## Funcionalidades
+## Funcionalidades e acessibilidade
 
 - Layout responsivo para diferentes tamanhos de tela
-- Busca de projetos sem diferenciar maiúsculas e minúsculas
-- Busca que ignora acentos
-- Filtragem por categoria
-- Contador de projetos encontrados
-- Mensagem de nenhum resultado encontrado
+- Busca de projetos sem diferenciar maiúsculas e minúsculas e que ignora acentos
+- Filtragem por categoria, combinável com a busca
+- Contador de projetos encontrados e mensagem para resultados vazios
 - Botão para limpar os filtros
 - Estrutura semântica com cabeçalho, conteúdo principal e rodapé
-- Indicador de foco para acessibilidade pelo teclado
+- Indicador de foco para navegação pelo teclado
 
 ## Como executar
 
@@ -65,15 +65,9 @@ Os filtros são limpos por meio do botão **Limpar filtros**.
 git clone https://github.com/kadidjaoliveira-tech/Desenvolvimento_Interface_ADS_B.git
 ```
 
-2. Acesse o diretório da pasta:
+2. Para abrir a página inicial demonstrativa, acesse a pasta do repositório e abra `Portfolio_TI_HTML_CSS_JS (1).html` no navegador. Também é possível usar a extensão **Live Server** no Visual Studio Code.
 
-```bash
-cd Desenvolvimento_Interface_ADS_B/Portfolio
-```
-
-3. Abra o arquivo `Portfolio_TI_HTML_CSS_JS.html` diretamente no navegador.
-
-Também é possível abrir a página utilizando a extensão **Live Server** no Visual Studio Code.
+3. Outra versão HTML/CSS/JavaScript está na pasta `Portfolio`. Para executá-la, abra `Portfolio/Portfolio_TI_HTML_CSS_JS.html` no navegador.
 
 ## Estrutura
 
@@ -87,6 +81,7 @@ Portfolio/
 └── page.md
 ```
 
-## Arquivo principal
+## Arquivos principais
 
-- [`Portfolio_TI_HTML_CSS_JS.html`](./Portfolio_TI_HTML_CSS_JS.html)
+- Página inicial demonstrativa na raiz: [`Portfolio_TI_HTML_CSS_JS (1).html`](../Portfolio_TI_HTML_CSS_JS%20(1).html)
+- Versão HTML/CSS/JavaScript na pasta `Portfolio`: [`Portfolio_TI_HTML_CSS_JS.html`](./Portfolio_TI_HTML_CSS_JS.html)
